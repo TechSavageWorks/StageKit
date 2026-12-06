@@ -4540,3 +4540,7 @@ Routine progress is plain, short text. Two markers are reserved and go at the to
 
 Use them nowhere else. End every message with a short status: what is done, what is still running, and
 what the owner needs to do, if anything.
+
+## Cloud agent handoffs
+
+For Claude Code and Codex Cloud, follow the [shared handoff standard](https://github.com/TechSavageWorks/.github/blob/main/docs/CROSS_AGENT_HANDOFF.md). Record approved project scope in the issue or draft PR before editing. Push small, reviewed checkpoints during the work and before long builds; include actual test results, blockers, and the next step. Have one writer per task branch, and preserve this repository’s existing release rules. The GitHub checkpoint captures pushed work only.

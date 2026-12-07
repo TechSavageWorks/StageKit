@@ -128,16 +128,35 @@ from hotkeys, or from the Stream Deck OBS Studio plugin's *Filter* and *Source* 
 
 These are real frames rendered by the plugin in its automated tests, using made-up sample images.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Shadow, Glow & Outline</b><br><img src="docs/images/shadow-backdrop.png" alt="Title text with a hard shadow, a soft shadow, a rounded dark panel, and an image with rounded corners and a soft shadow"></td>
-    <td width="50%" align="center"><b>Ambient Background: from image to finished backdrop</b><br><img src="docs/images/ambient-background.png" alt="Stages of the Ambient Background, from a plain image through blur, glow, mosaics and bloom to a background made from another source"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>StageKit Views: your controls in one dock</b><br><img src="docs/images/stagekit-controls.png" alt="StageKit Views buttons in Windows OBS with custom icons and a button-size control"></td>
-    <td align="center"><b>Native StageKit filters in OBS</b><br><img src="docs/images/native-scene-effects.png" alt="Four native StageKit filters rendered in OBS"></td>
-  </tr>
-</table>
+Expand a screenshot to view it here without leaving the README.
+
+<details>
+<summary>Shadow, Glow &amp; Outline</summary>
+
+<img src="docs/images/shadow-backdrop.png" alt="Title text with a hard shadow, a soft shadow, a rounded dark panel, and an image with rounded corners and a soft shadow">
+
+</details>
+
+<details>
+<summary>Ambient Background: from image to finished backdrop</summary>
+
+<img src="docs/images/ambient-background.png" alt="Stages of the Ambient Background, from a plain image through blur, glow, mosaics and bloom to a background made from another source">
+
+</details>
+
+<details>
+<summary>StageKit Views: your controls in one dock</summary>
+
+<img src="docs/images/stagekit-controls.png" alt="StageKit Views buttons in Windows OBS with custom icons and a button-size control">
+
+</details>
+
+<details>
+<summary>Native StageKit filters in OBS</summary>
+
+<img src="docs/images/native-scene-effects.png" alt="Four native StageKit filters rendered in OBS">
+
+</details>
 
 More pictures of every tool, including every blur type at three strengths, are in the [user guide](docs/USER_GUIDE.md).
 
